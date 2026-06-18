@@ -1,0 +1,5 @@
+# Optional dependencies for full ML mode
+# Install only if you plan to enable ML_CLASSIFIER_ENABLED or ML_REWRITE_ENABLED.
+torch>=2.2
+transformers>=4.40
+sentencepiece>=0.2

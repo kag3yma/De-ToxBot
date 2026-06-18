@@ -1,0 +1,13 @@
+{
+  "type": "message_new",
+  "event_id": "sample-event-1",
+  "object": {
+    "message": {
+      "id": 123,
+      "conversation_message_id": 45,
+      "peer_id": 2000000001,
+      "from_id": 111111,
+      "text": "Привет, это тестовое сообщение"
+    }
+  }
+}
